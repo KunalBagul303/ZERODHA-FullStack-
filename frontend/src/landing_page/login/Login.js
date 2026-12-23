@@ -18,7 +18,7 @@ function Login() {
         alert("Login Successful ✅");
 
         // ✅ redirect to dashboard app (port 3001)
-        window.location.href = "http://localhost:3001";
+        window.location.href = "https://zerodha-fullstack-dashboard.onrender.com";
       } else {
         alert(res.data.message || "Login failed ❌");
       }
